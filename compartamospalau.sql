@@ -1,0 +1,33 @@
+CREATE TABLE `carrera` (
+  `NOMBRE` varchar(100) NOT NULL,
+  `FACULTAD` varchar(100) DEFAULT NULL,
+  `NIVEL_ACADEMICO` varchar(50) DEFAULT NULL,
+  `FECHA_INICIO_VIGENCIA` datetime DEFAULT NULL,
+  `FECHA_FIN_VIGENCIA` datetime DEFAULT NULL
+) ;
+
+CREATE TABLE `estudiante` (
+  `NUM_MATRICULA` varchar(20) NOT NULL
+)
+
+
+CREATE TABLE `profesor` (
+  `IDENTIFICACION` varchar(20) NOT NULL,
+  `EXPERIENCIA` int(11) DEFAULT NULL,
+  `ES_ESPECIALIZADO` char(1) DEFAULT NULL
+) ;
+
+
+CREATE TABLE `universidad` (
+  `SIGLA` char(5) NOT NULL,
+  `NOMBRE` varchar(100) NOT NULL,
+  `CIUDAD` varchar(100) DEFAULT NULL,
+  `ANNO_FUNDACION` int(11) DEFAULT NULL
+)
+
+
+CREATE TABLE `usuario` (
+  `CODIGO` varchar(20) NOT NULL,
+  `NOMBRE_COMPLETO` varchar(200) NOT NULL,
+  `CONTRASENNA` varchar(100) NOT NULL
+) ;
